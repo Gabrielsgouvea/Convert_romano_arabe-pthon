@@ -1,5 +1,4 @@
 # Convert_romano_arabe-pthon
-# boas-vinda-Python
 Conversosr de números - Evolução de 2012 para 2026
 Este projeto é uma releitura modernizada de um programa em Python, desenvolvido originalmente em 2012.
 
